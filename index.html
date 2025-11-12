@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fajar Pangestu Amandaru - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* CSS Kustom */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+
+        .card:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-3px);
+            transition: all 0.3s ease-in-out;
+        }
+
+        .skill-card:hover .skill-name {
+            animation: float 1s ease-in-out infinite;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-extrabold text-blue-600 tracking-wider fade-in" style="animation-delay: 0.1s;">Portfolio Fajar</h1>
+            <nav class="hidden md:block">
+                <a href="#ringkasan" class="text-gray-600 hover:text-blue-600 ml-6 transition duration-300">Ringkasan</a>
+                <a href="#pengalaman" class="text-gray-600 hover:text-blue-600 ml-6 transition duration-300">Pengalaman</a>
+                <a href="#pendidikan" class="text-gray-600 hover:text-blue-600 ml-6 transition duration-300">Pendidikan</a>
+                <a href="#keahlian" class="text-gray-600 hover:text-blue-600 ml-6 transition duration-300">Keahlian</a>
+                <a href="#proyek" class="text-gray-600 hover:text-blue-600 ml-6 transition duration-300">Proyek</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+        <section id="ringkasan" class="grid md:grid-cols-3 gap-10 items-center mb-20">
+            <div class="md:col-span-2">
+                <p class="text-xl text-blue-500 font-semibold mb-2 fade-in" style="animation-delay: 0.2s;">Halo, Saya adalah</p>
+                <h2 class="text-5xl md:text-6xl font-black text-gray-900 leading-tight mb-4 fade-in" style="animation-delay: 0.3s;">Fajar Pangestu Amandaru</h2>
+                <p class="text-2xl text-gray-600 mb-6 fade-in" style="animation-delay: 0.4s;">
+                    <span class="font-bold">Experience Seeker</span> di bidang Analisis Data & Pengembangan Perangkat Lunak.
+                </p>
+                <p class="text-lg text-gray-700 leading-relaxed fade-in" style="animation-delay: 0.5s;">
+                    Saya seorang profesional yang bersemangat di bidang analisis data dan pengembangan perangkat lunak. Dengan latar belakang teknologi informasi dan pengalaman pengoperasian komputer, saya memiliki keterampilan yang kuat dalam menangani data dan mengembangkan solusi teknologi. Saya senang menggunakan teknologi untuk memecahkan masalah dunia nyata.
+                </p>
+                <div class="mt-8 flex flex-wrap gap-4 fade-in" style="animation-delay: 0.6s;">
+                    <a href="mailto:fajarpangestuam@gmail.com" class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition duration-300 shadow-lg">Hubungi Saya</a>
+                    <a href="#keahlian" class="bg-white text-blue-600 border border-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition duration-300">Lihat Keahlian</a>
+                </div>
+            </div>
+            <div class="md:col-span-1 flex justify-center fade-in" style="animation-delay: 0.7s;">
+                <img src="profil_pic.jpg" alt="Foto Profil Fajar Pangestu Amandaru" class="w-64 h-64 object-cover rounded-full shadow-2xl border-4 border-white transform hover:scale-105 transition duration-500">
+            </div>
+        </section>
+
+        <hr class="my-12 border-gray-200">
+
+        <section id="pengalaman" class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-900 mb-10 text-center">🏆 Pengalaman</h3>
+            
+            <div class="card bg-white p-6 rounded-xl shadow-lg mb-6 border-l-4 border-blue-500 fade-in" style="animation-delay: 0.9s;">
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-semibold text-gray-900">Co-Founder | PT. Indo Apexion Global</h4>
+                    <p class="text-sm text-gray-500">Juni 2025 - Sekarang</p>
+                </div>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Melakukan pengembangan teknis perusahaan.</li>
+                    <li>Mengelola dan melakukan manajemen terhadap hal engineering.</li>
+                </ul>
+            </div>
+
+            <div class="card bg-white p-6 rounded-xl shadow-lg mb-6 border-l-4 border-blue-500 fade-in" style="animation-delay: 1.0s;">
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-semibold text-gray-900">Project Manager | Agency Joki Website</h4>
+                    <p class="text-sm text-gray-500">November 2023 - Juli 2025</p>
+                </div>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Merencanakan dan mengimplementasikan modul rencana yang sudah dibuat.</li>
+                    <li>Membangun hubungan strategis dengan client agar memperluas pasar.</li>
+                </ul>
+            </div>
+            
+            <div class="card bg-white p-6 rounded-xl shadow-lg border-l-4 border-blue-500 fade-in" style="animation-delay: 1.1s;">
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-semibold text-gray-900">Magang Pengarsipan | PT. PLN (Persero)</h4>
+                    <p class="text-sm text-gray-500">September 2016 - Desember 2016</p>
+                </div>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <li>Berpartisipasi dalam program magang di bidang pengarsipan.</li>
+                    <li>Melakukan pengarsipan dan membangun aplikasi pengarsipan untuk sekolah.</li>
+                    <li>Membuat program untuk ujian percobaan magang.</li>
+                </ul>
+            </div>
+        </section>
+
+        <hr class="my-12 border-gray-200">
+
+        <section id="pendidikan" class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-900 mb-10 text-center">🎓 Pendidikan</h3>
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <div class="card bg-white p-6 rounded-xl shadow-lg border-t-4 border-green-500 fade-in" style="animation-delay: 1.3s;">
+                    <h4 class="text-xl font-semibold text-gray-900">Sarjana Komputer - Teknik Informatika</h4>
+                    <p class="text-lg text-blue-600 mb-2">Universitas Indraprasta PGRI</p>
+                    <p class="text-gray-500">2020 - 2025</p>
+                </div>
+
+                <div class="card bg-white p-6 rounded-xl shadow-lg border-t-4 border-green-500 fade-in" style="animation-delay: 1.4s;">
+                    <h4 class="text-xl font-semibold text-gray-900">SOFTWARE ENGINEERING</h4>
+                    <p class="text-lg text-blue-600 mb-2">SMKN 1 Cibinong</p>
+                    <p class="text-gray-500">07/2015 - 07/2018</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-12 border-gray-200">
+
+        <section id="keahlian" class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-900 mb-10 text-center">🛠️ Keahlian & Sertifikasi</h3>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <a href="https://www.coursera.org/account/accomplishments/verify/3AJNABNVU9W7" target="_blank" class="skill-card block bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 hover:border-red-600 transition duration-300 fade-in" style="animation-delay: 1.7s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Advanced Learning Algorithms</h4>
+                    <p class="text-sm text-red-500 font-semibold mb-3">DeepLearning.AI, Stanford University</p>
+                    <p class="text-gray-700">Sertifikasi: Advanced Learning Algorithms (DeepLearning.AI)</p>
+                    <span class="text-blue-500 text-sm mt-2 block hover:underline">Lihat Sertifikat &rarr;</span>
+                </a>
+                
+                <a href="https://www.coursera.org/account/accomplishments/verify/JA9PY68YNB3H" target="_blank" class="skill-card block bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 hover:border-red-600 transition duration-300 fade-in" style="animation-delay: 1.8s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Mathematics for Machine Learning: PCA</h4>
+                    <p class="text-sm text-red-500 font-semibold mb-3">Imperial College London</p>
+                    <p class="text-gray-700">Sertifikasi: Mathematics for Machine Learning: PCA (Coursera)</p>
+                    <span class="text-blue-500 text-sm mt-2 block hover:underline">Lihat Sertifikat &rarr;</span>
+                </a>
+
+                <a href="https://www.coursera.org/account/accomplishments/verify/EE45NS29ZY72" target="_blank" class="skill-card block bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 hover:border-red-600 transition duration-300 fade-in" style="animation-delay: 1.9s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Crash Course on Python</h4>
+                    <p class="text-sm text-red-500 font-semibold mb-3">Google</p>
+                    <p class="text-gray-700">Sertifikasi: Crash Course on Python (Google)</p>
+                    <span class="text-blue-500 text-sm mt-2 block hover:underline">Lihat Sertifikat &rarr;</span>
+                </a>
+
+                <a href="https://www.coursera.org/account/accomplishments/verify/7U2EK23PJLNC" target="_blank" class="skill-card block bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 hover:border-red-600 transition duration-300 fade-in" style="animation-delay: 1.9s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Analyze Data to Answer Questions</h4>
+                    <p class="text-sm text-red-500 font-semibold mb-3">Google</p>
+                    <p class="text-gray-700">Sertifikasi: Analyze Data to Answer Questions (Google)</p>
+                    <span class="text-blue-500 text-sm mt-2 block hover:underline">Lihat Sertifikat &rarr;</span>
+                </a>
+
+                <a href="https://www.coursera.org/account/accomplishments/verify/BVQKG865S8KY" target="_blank" class="skill-card block bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 hover:border-red-600 transition duration-300 fade-in" style="animation-delay: 1.9s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Ask Questions to Make Data-Driven Decisions</h4>
+                    <p class="text-sm text-red-500 font-semibold mb-3">Google</p>
+                    <p class="text-gray-700">Sertifikasi: Ask Questions to Make Data-Driven Decisions (Google)</p>
+                    <span class="text-blue-500 text-sm mt-2 block hover:underline">Lihat Sertifikat &rarr;</span>
+                </a>
+
+                <a href="https://www.coursera.org/account/accomplishments/verify/VWQUARXE96WQ" target="_blank" class="skill-card block bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 hover:border-red-600 transition duration-300 fade-in" style="animation-delay: 1.9s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Supervised Machine Learning: Regression and Classification</h4>
+                    <p class="text-sm text-red-500 font-semibold mb-3">DeepLearning.AI</p>
+                    <p class="text-gray-700">Sertifikasi: Supervised Machine Learning: Regression and Classification</p>
+                    <span class="text-blue-500 text-sm mt-2 block hover:underline">Lihat Sertifikat &rarr;</span>
+                </a>
+
+                <div class="skill-card bg-white p-6 rounded-xl shadow-lg border-b-4 border-gray-400 fade-in" style="animation-delay: 2.0s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">SQL</h4>
+                    <p class="text-sm text-gray-600 font-semibold mb-3">Tingkat: Menengah</p>
+                    <p class="text-gray-700">Keahlian dalam mengelola data relasional.</p>
+                </div>
+                
+                <div class="skill-card bg-white p-6 rounded-xl shadow-lg border-b-4 border-gray-400 fade-in" style="animation-delay: 2.1s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Microsoft Office</h4>
+                    <p class="text-sm text-gray-600 font-semibold mb-3">Tingkat: Profesional</p>
+                    <p class="text-gray-700">Mahir membuat laporan dan presentasi profesional.</p>
+                </div>
+                
+                <div class="skill-card bg-white p-6 rounded-xl shadow-lg border-b-4 border-gray-400 fade-in" style="animation-delay: 2.2s;">
+                    <h4 class="skill-name text-xl font-bold text-gray-900 mb-1">Komunikasi & Problem Solving</h4>
+                    <p class="text-sm text-gray-600 font-semibold mb-3">Tingkat: Profesional</p>
+                    <p class="text-gray-700">Keterampilan lunak yang kuat untuk kerja tim.</p>
+                </div>
+                
+            </div>
+
+        <hr class="my-12 border-gray-200">
+
+        <section id="proyek" class="mb-20">
+            <h3 class="text-4xl font-bold text-gray-900 mb-10 text-center">Proyek</h3>
+            
+            <div class="card bg-white p-6 rounded-xl shadow-lg mb-6 border-l-4 border-blue-500 fade-in" style="animation-delay: 0.9s;">
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-semibold text-gray-900">Implementasi Data Mining Penjualan Sparepart</h4>
+                    <p class="text-sm text-gray-500">2025</p>
+                </div>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <p>Program yang diperuntukan sebagai perbandingan dari salah satu distributor sparepart seberapa laris atau tidak item produk nya menggunakan algoritma pada data mining</p>
+                    <p><b>Fitur yang terdapat dalam aplikasi tersebut : </b></p>
+                    <li>login</li>
+                    <li>Analisa penjualan produk</li>
+                    <li>Prediksi penjualan produk</li>
+                    <li>Reporting</li>
+                    <li>Visualisasi Data</li>
+                </ul>
+            </div>
+
+            <div class="card bg-white p-6 rounded-xl shadow-lg mb-6 border-l-4 border-blue-500 fade-in" style="animation-delay: 1.0s;">
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-semibold text-gray-900">Acne Detection berbasis deep learning</h4>
+                    <p class="text-sm text-gray-500">2024</p>
+                </div>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <p>Aplikasi berbasis web yang bertujuan sebagai pendeteksian penyakit kulit (jerawat) dengan dataset yang diambil dari platform kaggle dan diimplementasikan kedalam deep learning</p>
+                    <p><b>Fitur yang terdapat dalam aplikasi tersebut : </b></p>
+                    <li>Tutorial menggunakan aplikasi tersebut</li>
+                    <li>Prediksi penyakit kulit</li>
+                </ul>
+            </div>
+            
+            <div class="card bg-white p-6 rounded-xl shadow-lg border-l-4 border-blue-500 fade-in" style="animation-delay: 1.1s;">
+                <div class="flex justify-between items-start mb-2">
+                    <h4 class="text-xl font-semibold text-gray-900">Expert System Pneumonia Detection menggunakan CNN</h4>
+                    <p class="text-sm text-gray-500">2024</p>
+                </div>
+                <ul class="list-disc list-inside text-gray-700 space-y-1 ml-4">
+                    <p>Aplikasi berbasis website yang bertujuan untuk memprediksi apakah hasil rontgen tersebut terdiagnosis penyakit pneumonia atau tidak menggunakan citra gambar.</p>
+                    <p><b>Fitur yang terdapat dalam aplikasi tersebut : </b></p> 
+                    <li>Informasi cara penggunaan aplikasi.</li>
+                    <li>Melakukan prediksi terhadap hasil rontgen.</li>
+                    <li>Melakukan Reporting pada hasil prediksi</li>
+                    <li>Login</li>
+                </ul>
+            </div>
+        </section>
+
+            
+            <h4 class="text-2xl font-bold text-gray-900 mt-12 mb-6 text-center">🌐 Kemampuan Bahasa</h4>
+            <div class="flex justify-center flex-wrap gap-6">
+                <div class="bg-white p-4 rounded-lg shadow-md text-center">
+                    <p class="text-lg font-semibold">Bahasa Indonesia</p>
+                    <p class="text-blue-600">Bahasa Asli / Fasih</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center">
+                    <p class="text-lg font-semibold">English</p>
+                    <p class="text-blue-600">Menengah</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow-md text-center">
+                    <p class="text-lg font-semibold">Mandarin</p>
+                    <p class="text-blue-600">Dasar</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="mailto:fajarpangestuam@gmail.com" class="hover:text-blue-400 transition duration-300">Email: fajarpangestuam@gmail.com</a>
+                <a href="tel:+6285218815720" class="hover:text-blue-400 transition duration-300">Telepon: +62 852 1881 5720</a>
+                <p>Lokasi: Bogor, Indonesia</p>
+            </div>
+            <p class="text-sm text-gray-400">&copy; 2025 Fajar Pangestu Amandaru.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
